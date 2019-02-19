@@ -15,8 +15,10 @@ After the construction of each circuit, the coding was written for the specific 
 The results from each circuit iteration can be found in the images below:
 Part 2:
 This program had the LED illuminate and shut off at specified intervals continuously. 
+
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab5/blob/master/step2.jpg)
 ![](https://github.com/LSBA227/BAE305-Sp19-Lab5/blob/master/arduino2.png)
+
 Part 3: 
 This program provided a read out from the center pin of the potentiometer which would change with the variable resistance of the potentiometer.  
 
