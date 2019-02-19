@@ -13,6 +13,7 @@ The only assembly for this lab was building the circuit as specified by the sche
 After the construction of each circuit, the coding was written for the specific task given for the circuit and was tested by verifying, uploading, and and running the program through the Arduino.
 # Test Results
 The results from each circuit iteration can be found in the images below:
+
 Part 2:
 This program had the LED illuminate and shut off at specified intervals continuously. 
 
