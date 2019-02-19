@@ -7,7 +7,7 @@ Materials used were a bread board, resistors and wires, a potentiometer, a LED, 
 # Assembly Procedures
 The only assembly for this lab was building the circuit as specified by the schematic and changing the coding as needed for each circuit iteration.
 
-![](https://github.com/LSBA227/BAE305-Sp19-Lab5/blob/master/step1.jpg)
+![Part 1: Connecting the Arduino to the computer]( ![](https://github.com/LSBA227/BAE305-Sp19-Lab5/blob/master/step1.jpg))
 
 # Test Procedure 
 After the construction of each circuit, the coding was written for the specific task given for the circuit and was tested by verifying, uploading, and and running the program through the Arduino.
